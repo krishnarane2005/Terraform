@@ -1,0 +1,5 @@
+aws_region                    = "us-east-1"
+availability_zone             = "us-east-1a"
+ssh_public_key_path           = "~/.ssh/ec2-terraform.pub"
+ssh_allowed_cidrs             = ["203.0.113.10/32"]
+development_instance_two_type = "t2.micro"

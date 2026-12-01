@@ -1,0 +1,21 @@
+# Terraform working data and state may contain sensitive infrastructure details.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfstate.lock.info
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local variable files can contain account-specific values.
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Private keys
+*.pem
+*.key
